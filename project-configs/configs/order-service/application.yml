@@ -1,0 +1,5 @@
+rabbit:
+  product:
+    exchange: product.exchange
+    queue: product.queue
+    routing-key: product.routing
